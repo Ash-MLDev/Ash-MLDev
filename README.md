@@ -70,32 +70,6 @@ putting the finished model behind an interface someone can actually use.
 <tr>
 <td width="50%" valign="top">
 
-### [Home Credit Default Risk](https://github.com/Ash-MLDev/project2_home_credit_default_risk)
-
-<img src="badges/python.svg" /> <img src="badges/pandas.svg" /> <img src="badges/in-progress.svg" />
-
-Credit default prediction on the Home Credit dataset — feature engineering across several
-related tables (bureau history, previous applications, installments), gradient-boosted models,
-evaluated by ROC-AUC, with a scorecard-style view of what drives default.
-
-<!-- EDIT: add your best CV / leaderboard ROC-AUC once you have one -->
-
-</td>
-<td width="50%" valign="top">
-
-### [Customer Churn Prediction](https://github.com/Ash-MLDev/customer-churn-prediction)
-
-<img src="badges/python.svg" /> <img src="badges/sklearn.svg" />
-
-Early learning project: EDA on 1,000 telecom customers, five classifiers tuned with `GridSearchCV`,
-and a Streamlit app for live predictions. The README lists what the next version fixes: a
-majority-class baseline, cost-based metrics instead of accuracy, and contract and support features.
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
 ### [Phishing Website Detector](https://github.com/Ash-MLDev/phishing-website-detector)
 
 <img src="badges/python.svg" /> <img src="badges/sklearn.svg" /> <img src="badges/flask.svg" />
@@ -127,6 +101,32 @@ with a quarter of the deep model's parameters. Served through a Flask web front 
 
 What drives a book's sales and ratings: cleaned 1,070 records, showed that zero revenue for 61% of
 Amazon titles is a recording artifact rather than low sales, and planned a leakage-free model.
+
+</td>
+<td width="50%" valign="top">
+
+### [Customer Churn Prediction](https://github.com/Ash-MLDev/customer-churn-prediction)
+
+<img src="badges/python.svg" /> <img src="badges/sklearn.svg" />
+
+Early learning project: EDA on 1,000 telecom customers, five classifiers tuned with `GridSearchCV`,
+and a Streamlit app for live predictions. The README lists what the next version fixes: a
+majority-class baseline, cost-based metrics instead of accuracy, and contract and support features.
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### [Home Credit Default Risk](https://github.com/Ash-MLDev/project2_home_credit_default_risk)
+
+<img src="badges/python.svg" /> <img src="badges/pandas.svg" /> <img src="badges/in-progress.svg" />
+
+Credit default prediction on the Home Credit dataset — feature engineering across several
+related tables (bureau history, previous applications, installments), gradient-boosted models,
+evaluated by ROC-AUC, with a scorecard-style view of what drives default.
+
+<!-- EDIT: add your best CV / leaderboard ROC-AUC once you have one -->
 
 </td>
 <td width="50%" valign="top">
