@@ -96,18 +96,6 @@ majority-class baseline, cost-based metrics instead of accuracy, and contract an
 <tr>
 <td width="50%" valign="top">
 
-### Transaction Fraud Detection
-
-<img src="badges/python.svg" /> <img src="badges/sklearn.svg" /> <img src="badges/planned.svg" />
-
-Fraud classifier on heavily imbalanced transaction data — time-based validation, resampling vs.
-class weights, and a decision threshold chosen from the cost of a missed fraud versus a false alarm.
-
-<!-- EDIT: link the repo once it's public -->
-
-</td>
-<td width="50%" valign="top">
-
 ### [Phishing Website Detector](https://github.com/Ash-MLDev/phishing-website-detector)
 
 <img src="badges/python.svg" /> <img src="badges/sklearn.svg" /> <img src="badges/flask.svg" />
@@ -118,8 +106,6 @@ over- and underfitting checks, then persisted with joblib and served through a F
 **0.97 accuracy** on the hold-out set.
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 ### [Spaceship Titanic — Neural Network Classifier](https://github.com/Ash-MLDev/spaceship-titanic)
@@ -129,18 +115,6 @@ over- and underfitting checks, then persisted with joblib and served through a F
 Diploma project for the Data Science program. Three TensorFlow/Keras architectures compared;
 the shallow L2-regularized network wins with **0.779 accuracy / 0.870 ROC-AUC** on the test set
 with a quarter of the deep model's parameters. Served through a Flask web front end.
-
-</td>
-<td width="50%" valign="top">
-
-### SQL Analytics & BI Dashboard
-
-<img src="badges/sql.svg" /> <img src="badges/powerbi.svg" />
-
-Analytics over a relational TV-series database — joins, aggregation and subqueries driven
-from Python, with the results presented in a Power BI dashboard.
-
-<!-- EDIT: publish the notebook + .pbix if you want this one to count -->
 
 </td>
 </tr>
@@ -156,6 +130,7 @@ Amazon titles is a recording artifact rather than low sales, and planned a leaka
 
 </td>
 <td width="50%" valign="top">
+
 </td>
 </tr>
 </table>
