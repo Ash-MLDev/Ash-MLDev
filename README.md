@@ -83,15 +83,13 @@ evaluated by ROC-AUC, with a scorecard-style view of what drives default.
 </td>
 <td width="50%" valign="top">
 
-### Telecom Customer Churn
+### [Customer Churn Prediction](https://github.com/Ash-MLDev/customer-churn-prediction)
 
-<img src="badges/python.svg" /> <img src="badges/sklearn.svg" /> <img src="badges/planned.svg" />
+<img src="badges/python.svg" /> <img src="badges/sklearn.svg" />
 
-Churn model for a subscription telecom business — the domain I work in. Starts from the
-questions that decide the model: what counts as churn, over what horizon, and which retention
-action the prediction triggers. Evaluated on lift and expected retained revenue, not just accuracy.
-
-<!-- EDIT: link the repo once it's public -->
+Early learning project: EDA on 1,000 telecom customers, five classifiers tuned with `GridSearchCV`,
+and a Streamlit app for live predictions. The README lists what the next version fixes: a
+majority-class baseline, cost-based metrics instead of accuracy, and contract and support features.
 
 </td>
 </tr>
