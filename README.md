@@ -3,7 +3,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D0D0D,45:8A2BE2,100:FF2E97&height=190&section=header&text=Ash-MLDev&fontSize=62&fontColor=00F0FF&animation=fadeIn&fontAlignY=34&desc=Finance%20analytics%20%E2%86%92%20Data%20Science%20and%20Machine%20Learning&descSize=17&descAlignY=54" width="100%" alt="banner" />
 
 <a href="https://github.com/Ash-MLDev">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=24&duration=3200&pause=900&color=00F0FF&center=true&vCenter=true&width=780&height=64&lines=FP%26A+Analyst+at+a+5G+telecom+operator;Credit+risk+%C2%B7+Churn+%C2%B7+Fraud+modeling;Open+to+Data+Science+%2F+ML+roles" alt="typing" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=24&duration=3200&pause=900&color=00F0FF&center=true&vCenter=true&width=780&height=64&lines=Senior+Financial+Analyst+at+a+5G+telecom+operator;Credit+risk+%C2%B7+Churn+%C2%B7+Fraud+modeling;Open+to+Data+Science+%2F+ML+roles" alt="typing" />
 </a>
 
 <br/>
@@ -17,7 +17,7 @@
 
 ## About
 
-I'm an FP&A specialist at a 5G / fixed-wireless telecom operator in Tashkent — budgeting,
+I'm a senior financial analyst at a 5G / fixed-wireless telecom operator in Tashkent — budgeting,
 cash flow forecasting and variance analysis. Before that I spent two
 years at EY in business analysis and advisory. I'm moving that work into data science and
 machine learning: same problems, better tools.
@@ -110,32 +110,27 @@ class weights, and a decision threshold chosen from the cost of a missed fraud v
 </td>
 <td width="50%" valign="top">
 
-### Phishing Website Detector
+### [Phishing Website Detector](https://github.com/Ash-MLDev/phishing-website-detector)
 
 <img src="badges/python.svg" /> <img src="badges/sklearn.svg" /> <img src="badges/flask.svg" />
 
 End-to-end classifier that flags phishing URLs from their feature set. EDA and cleaning,
 a `GradientBoostingClassifier` tuned with `GridSearchCV` over `StratifiedKFold`, explicit
 over- and underfitting checks, then persisted with joblib and served through a Flask app.
-
-<!-- EDIT: push this repo and link it here -->
-`repo: not yet published`
+**0.97 accuracy** on the hold-out set.
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-### Spaceship Titanic — Neural Network Classifier
+### [Spaceship Titanic — Neural Network Classifier](https://github.com/Ash-MLDev/spaceship-titanic)
 
 <img src="badges/python.svg" /> <img src="badges/tensorflow.svg" /> <img src="badges/flask.svg" />
 
-Diploma project for the Data Science program. Binary classifier built in TensorFlow/Keras on
-the Spaceship Titanic dataset, with cross-validation, two documented notebooks, and a Flask
-web front end for live predictions.
-
-<!-- EDIT: push this repo and link it here -->
-`repo: not yet published`
+Diploma project for the Data Science program. Three TensorFlow/Keras architectures compared;
+the shallow L2-regularized network wins with **0.779 accuracy / 0.870 ROC-AUC** on the test set
+with a quarter of the deep model's parameters. Served through a Flask web front end.
 
 </td>
 <td width="50%" valign="top">
@@ -151,6 +146,20 @@ from Python, with the results presented in a Power BI dashboard.
 
 </td>
 </tr>
+<tr>
+<td width="50%" valign="top">
+
+### [Book Sales & Ratings EDA](https://github.com/Ash-MLDev/books-sales-eda)
+
+<img src="badges/python.svg" /> <img src="badges/pandas.svg" />
+
+What drives a book's sales and ratings: cleaned 1,070 records, showed that zero revenue for 61% of
+Amazon titles is a recording artifact rather than low sales, and planned a leakage-free model.
+
+</td>
+<td width="50%" valign="top">
+</td>
+</tr>
 </table>
 
 <div align="center">
@@ -159,7 +168,7 @@ from Python, with the results presented in a Power BI dashboard.
 
 ## Experience
 
-**FP&A Specialist — Perfectum Mobile** (5G / FWA telecom operator) · 2025 – present
+**Senior Financial Analyst — Perfectum Mobile** (5G / FWA telecom operator) · 2025 – present
 > Budgeting, cash flow forecasting (IAS 7 direct method) and variance analysis. Built a Power Query /
 > Power Pivot pipeline for subscriber revenue reporting, and maintain loan portfolio actuals and
 > DSCR covenant reporting for the company's lenders. Work daily with commercial, network, IT and
