@@ -3,7 +3,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2E3440,100:4C566A&height=190&section=header&text=Ash-MLDev&fontSize=62&fontColor=ECEFF4&animation=fadeIn&fontAlignY=34&desc=Finance%20analytics%20%E2%86%92%20Data%20Science%2C%20ML%20and%20LLMs&descSize=17&descAlignY=54" width="100%" alt="banner" />
 
 <a href="https://github.com/Ash-MLDev">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=24&duration=3200&pause=900&color=81A1C1&center=true&vCenter=true&width=780&height=64&lines=Senior+Financial+Analyst+at+a+5G+telecom+operator;Credit+risk+%C2%B7+Churn+modeling" alt="typing" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=24&duration=3200&pause=900&color=81A1C1&center=true&vCenter=true&width=780&height=64&lines=Senior+Financial+Analyst+at+a+5G+telecom+operator;Churn+modeling" alt="typing" />
 </a>
 
 <br/>
