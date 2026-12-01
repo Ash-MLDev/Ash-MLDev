@@ -19,7 +19,7 @@
 
 I'm a senior financial analyst at a 5G / fixed-wireless telecom operator in Tashkent — budgeting,
 cash flow forecasting and variance analysis. Before that I spent two years at EY in business
-analysis and advisory, and about a year and a half as a finance manager for US logistics
+analysis and advisory, and under a year as a finance manager for US logistics
 companies. I'm moving that work into data science and machine learning: same problems, better tools.
 
 My ML background comes from a six-month Data Science program plus self-study, not from a job yet.
