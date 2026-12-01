@@ -8,8 +8,8 @@
 
 <br/>
 
-<a href="mailto:ashotpalyants@gmail.com"><img src="badges/email.svg" alt="Email" /></a>
-<a href="https://www.linkedin.com/in/ashotp"><img src="badges/linkedin.svg" alt="LinkedIn" /></a>
+<a href="mailto:ashotpalyants@gmail.com"><img src="assets/badges/email.svg" alt="Email" /></a>
+<a href="https://www.linkedin.com/in/ashotp"><img src="assets/badges/linkedin.svg" alt="LinkedIn" /></a>
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=4C566A&height=3&section=header" width="100%" alt="divider" />
 
@@ -46,19 +46,19 @@ putting the finished model behind an interface someone can actually use.
 
 **Languages**
 <br/>
-<img src="badges/python.svg" alt="Python" /> <img src="badges/sql.svg" alt="SQL" /> <img src="badges/tsql.svg" alt="T-SQL" />
+<img src="assets/badges/python.svg" alt="Python" /> <img src="assets/badges/sql.svg" alt="SQL" /> <img src="assets/badges/tsql.svg" alt="T-SQL" />
 
 **Data & Analysis**
 <br/>
-<img src="badges/pandas.svg" alt="pandas" /> <img src="badges/numpy.svg" alt="NumPy" /> <img src="badges/scipy.svg" alt="SciPy" /> <img src="badges/matplotlib.svg" alt="Matplotlib" /> <img src="badges/seaborn.svg" alt="Seaborn" /> <img src="badges/powerbi.svg" alt="Power BI" />
+<img src="assets/badges/pandas.svg" alt="pandas" /> <img src="assets/badges/numpy.svg" alt="NumPy" /> <img src="assets/badges/scipy.svg" alt="SciPy" /> <img src="assets/badges/matplotlib.svg" alt="Matplotlib" /> <img src="assets/badges/seaborn.svg" alt="Seaborn" /> <img src="assets/badges/powerbi.svg" alt="Power BI" />
 
 **Machine Learning**
 <br/>
-<img src="badges/sklearn.svg" alt="scikit-learn" /> <img src="badges/tensorflow.svg" alt="TensorFlow / Keras" /> <img src="badges/nltk.svg" alt="NLTK" /> <img src="badges/lime.svg" alt="LIME" /> <img src="badges/pyspark.svg" alt="PySpark" />
+<img src="assets/badges/sklearn.svg" alt="scikit-learn" /> <img src="assets/badges/tensorflow.svg" alt="TensorFlow / Keras" /> <img src="assets/badges/nltk.svg" alt="NLTK" /> <img src="assets/badges/lime.svg" alt="LIME" /> <img src="assets/badges/pyspark.svg" alt="PySpark" />
 
 **Deployment & Tooling**
 <br/>
-<img src="badges/flask.svg" alt="Flask" /> <img src="badges/aiogram.svg" alt="aiogram" /> <img src="badges/tkinter.svg" alt="Tkinter" /> <img src="badges/joblib.svg" alt="joblib" /> <img src="badges/jupyter.svg" alt="Jupyter" /> <img src="badges/git.svg" alt="Git" />
+<img src="assets/badges/flask.svg" alt="Flask" /> <img src="assets/badges/aiogram.svg" alt="aiogram" /> <img src="assets/badges/tkinter.svg" alt="Tkinter" /> <img src="assets/badges/joblib.svg" alt="joblib" /> <img src="assets/badges/jupyter.svg" alt="Jupyter" /> <img src="assets/badges/git.svg" alt="Git" />
 
 <div align="center">
 <img src="https://capsule-render.vercel.app/api?type=rect&color=4C566A&height=3&section=header" width="100%" alt="divider" />
@@ -72,7 +72,7 @@ putting the finished model behind an interface someone can actually use.
 
 ### [Phishing Website Detector](https://github.com/Ash-MLDev/phishing-website-detector)
 
-<img src="badges/python.svg" /> <img src="badges/sklearn.svg" /> <img src="badges/flask.svg" />
+<img src="assets/badges/python.svg" /> <img src="assets/badges/sklearn.svg" /> <img src="assets/badges/flask.svg" />
 
 End-to-end classifier that flags phishing URLs from their feature set. EDA and cleaning,
 a `GradientBoostingClassifier` tuned with `GridSearchCV` over `StratifiedKFold`, explicit
@@ -84,7 +84,7 @@ over- and underfitting checks, then persisted with joblib and served through a F
 
 ### [Spaceship Titanic — Neural Network Classifier](https://github.com/Ash-MLDev/spaceship-titanic)
 
-<img src="badges/python.svg" /> <img src="badges/tensorflow.svg" /> <img src="badges/flask.svg" />
+<img src="assets/badges/python.svg" /> <img src="assets/badges/tensorflow.svg" /> <img src="assets/badges/flask.svg" />
 
 Diploma project for the Data Science program. Three TensorFlow/Keras architectures compared;
 the shallow L2-regularized network wins with **0.779 accuracy / 0.870 ROC-AUC** on the test set
@@ -97,7 +97,7 @@ with a quarter of the deep model's parameters. Served through a Flask web front 
 
 ### [Book Sales & Ratings EDA](https://github.com/Ash-MLDev/books-sales-eda)
 
-<img src="badges/python.svg" /> <img src="badges/pandas.svg" />
+<img src="assets/badges/python.svg" /> <img src="assets/badges/pandas.svg" />
 
 What drives a book's sales and ratings: cleaned 1,070 records, showed that zero revenue for 61% of
 Amazon titles is a recording artifact rather than low sales, and planned a leakage-free model.
@@ -107,7 +107,7 @@ Amazon titles is a recording artifact rather than low sales, and planned a leaka
 
 ### [Customer Churn Prediction](https://github.com/Ash-MLDev/customer-churn-prediction)
 
-<img src="badges/python.svg" /> <img src="badges/sklearn.svg" />
+<img src="assets/badges/python.svg" /> <img src="assets/badges/sklearn.svg" />
 
 Early learning project: EDA on 1,000 telecom customers, five classifiers tuned with `GridSearchCV`,
 and a Streamlit app for live predictions. The README lists what the next version fixes: a
@@ -120,7 +120,7 @@ majority-class baseline, cost-based metrics instead of accuracy, and contract an
 
 ### [Home Credit Default Risk](https://github.com/Ash-MLDev/project2_home_credit_default_risk)
 
-<img src="badges/python.svg" /> <img src="badges/pandas.svg" /> <img src="badges/in-progress.svg" />
+<img src="assets/badges/python.svg" /> <img src="assets/badges/pandas.svg" /> <img src="assets/badges/in-progress.svg" />
 
 Credit default prediction on the Home Credit dataset — feature engineering across several
 related tables (bureau history, previous applications, installments), gradient-boosted models,
@@ -133,7 +133,7 @@ evaluated by ROC-AUC, with a scorecard-style view of what drives default.
 
 ### [CBU Docs Assistant — RAG over Central Bank Regulations](https://github.com/Ash-MLDev/RAG_CBuz)
 
-<img src="badges/python.svg" /> <img src="badges/numpy.svg" /> <img src="badges/ollama.svg" /> <img src="badges/in-progress.svg" />
+<img src="assets/badges/python.svg" /> <img src="assets/badges/numpy.svg" /> <img src="assets/badges/ollama.svg" /> <img src="assets/badges/in-progress.svg" />
 
 Question answering over five Central Bank of Uzbekistan regulations, built from scratch in plain
 Python with local models. PDF pages are chunked with page metadata, embedded with Qwen3, searched by
@@ -199,8 +199,8 @@ don't contain the answer. **hit@5 = 1.00** on a 10-question retrieval eval.
 
 Open to Data Science, Credit Risk and ML roles — Tashkent, remote or relocation. Email is the fastest way to reach me.
 
-<a href="mailto:ashotpalyants@gmail.com"><img src="badges/email-long.svg" alt="Email" /></a>
-<a href="https://www.linkedin.com/in/ashotp"><img src="badges/linkedin.svg" alt="LinkedIn" /></a>
+<a href="mailto:ashotpalyants@gmail.com"><img src="assets/badges/email-long.svg" alt="Email" /></a>
+<a href="https://www.linkedin.com/in/ashotp"><img src="assets/badges/linkedin.svg" alt="LinkedIn" /></a>
 
 <br/><br/>
 
