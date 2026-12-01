@@ -40,7 +40,7 @@ putting the finished model behind an interface someone can actually use.
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=python,sqlite,postgres,sklearn,tensorflow,flask,git,github,vscode&theme=dark&perline=9" alt="stack" /> <img src="assets/ollama-tile.svg" width="48" alt="Ollama" />
+<img src="assets/stack.svg" width="440" alt="Python, pandas, NumPy, Jupyter, SQLite, PostgreSQL, scikit-learn, TensorFlow, Ollama, Flask, Git, GitHub, PyCharm, VS Code" /> <img src="assets/ollama-tile.svg" width="48" alt="Ollama" />
 
 </div>
 
