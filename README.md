@@ -3,7 +3,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2E3440,100:4C566A&height=190&section=header&text=Ash-MLDev&fontSize=62&fontColor=ECEFF4&animation=fadeIn&fontAlignY=34&desc=Finance%20analytics%20%E2%86%92%20Data%20Science%2C%20ML%20and%20LLMs&descSize=17&descAlignY=54" width="100%" alt="banner" />
 
 <a href="https://github.com/Ash-MLDev">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=24&duration=3200&pause=900&color=81A1C1&center=true&vCenter=true&width=780&height=64&lines=Senior+Financial+Analyst+at+a+5G+telecom+operator;Churn+modeling" alt="typing" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=24&duration=3200&pause=900&color=81A1C1&center=true&vCenter=true&width=780&height=64&lines=Senior+Financial+Analyst+at+a+5G+telecom+operator" alt="typing" />
 </a>
 
 <br/>
@@ -18,18 +18,17 @@
 ## About
 
 I'm a senior financial analyst at a 5G / fixed-wireless telecom operator in Tashkent — budgeting,
-cash flow forecasting and variance analysis. Before that I spent two
-years at EY in business analysis and advisory. I'm moving that work into data science and
-machine learning: same problems, better tools.
+cash flow forecasting and variance analysis. Before that I spent two years at EY in business
+analysis and advisory, and about a year and a half as a finance manager for US logistics
+companies. I'm moving that work into data science and machine learning: same problems, better tools.
 
 My ML background comes from a six-month Data Science program plus self-study, not from a job yet.
 What I took from it is the full workflow rather than just calling `.fit()`: cleaning real data,
 splitting it properly, tuning with cross-validation, checking for over- and underfitting, and
 putting the finished model behind an interface someone can actually use.
 
-- **Open to Data Scientist, Credit Risk / ML modeling and ML Engineer roles** — on-site in Tashkent, hybrid, remote or relocation
+- **Open to Data Scientist, Credit Risk / ML modeling, ML Engineer and AI Engineer roles** — on-site in Tashkent, hybrid, remote or relocation
 - Current projects: credit default prediction on Home Credit data, and a RAG assistant over Central Bank of Uzbekistan regulations
-- Bring a finance lens: I know what a model output has to turn into for a CFO, a risk committee or a lender
 - Banking industry experience from EY advisory work for a state bank: treasury operating model, liquidity policy and stress testing
 - Working languages: **English** and **Russian** (fluent)
 
@@ -41,7 +40,7 @@ putting the finished model behind an interface someone can actually use.
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=python,sqlite,postgres,sklearn,tensorflow,flask,git,github,vscode&theme=dark&perline=9" alt="stack" />
+<img src="https://skillicons.dev/icons?i=python,sqlite,postgres,sklearn,tensorflow,flask,git,github,vscode&theme=dark&perline=9" alt="stack" /> <img src="assets/ollama-tile.svg" width="48" alt="Ollama" />
 
 </div>
 
