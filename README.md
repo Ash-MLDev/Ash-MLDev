@@ -1,9 +1,9 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2E3440,100:4C566A&height=190&section=header&text=Ash-MLDev&fontSize=62&fontColor=ECEFF4&animation=fadeIn&fontAlignY=34&desc=Finance%20analytics%20%E2%86%92%20Data%20Science%20and%20Machine%20Learning&descSize=17&descAlignY=54" width="100%" alt="banner" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2E3440,100:4C566A&height=190&section=header&text=Ash-MLDev&fontSize=62&fontColor=ECEFF4&animation=fadeIn&fontAlignY=34&desc=Finance%20analytics%20%E2%86%92%20Data%20Science%2C%20ML%20and%20LLMs&descSize=17&descAlignY=54" width="100%" alt="banner" />
 
 <a href="https://github.com/Ash-MLDev">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=24&duration=3200&pause=900&color=81A1C1&center=true&vCenter=true&width=780&height=64&lines=Senior+Financial+Analyst+at+a+5G+telecom+operator;Credit+risk+%C2%B7+Churn+modeling;Open+to+Data+Science+%2F+ML+roles" alt="typing" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=24&duration=3200&pause=900&color=81A1C1&center=true&vCenter=true&width=780&height=64&lines=Senior+Financial+Analyst+at+a+5G+telecom+operator;Credit+risk+%C2%B7+Churn+modeling" alt="typing" />
 </a>
 
 <br/>
@@ -28,8 +28,9 @@ splitting it properly, tuning with cross-validation, checking for over- and unde
 putting the finished model behind an interface someone can actually use.
 
 - **Open to Data Scientist, Credit Risk / ML modeling and ML Engineer roles** — on-site in Tashkent, hybrid, remote or relocation
-- Focus domains: **credit risk** and **customer churn** — the places where finance and ML overlap
+- Current projects: credit default prediction on Home Credit data, and a RAG assistant over Central Bank of Uzbekistan regulations
 - Bring a finance lens: I know what a model output has to turn into for a CFO, a risk committee or a lender
+- Banking industry experience from EY advisory work for a state bank: treasury operating model, liquidity policy and stress testing
 - Working languages: **English** and **Russian** (fluent)
 
 <div align="center">
@@ -55,6 +56,10 @@ putting the finished model behind an interface someone can actually use.
 **Machine Learning**
 <br/>
 <img src="assets/badges/sklearn.svg" alt="scikit-learn" /> <img src="assets/badges/tensorflow.svg" alt="TensorFlow / Keras" /> <img src="assets/badges/nltk.svg" alt="NLTK" /> <img src="assets/badges/lime.svg" alt="LIME" /> <img src="assets/badges/pyspark.svg" alt="PySpark" />
+
+**LLM & RAG**
+<br/>
+<img src="assets/badges/ollama.svg" alt="Ollama" /> <img src="assets/badges/rag.svg" alt="RAG" /> <img src="assets/badges/embeddings.svg" alt="Embeddings" /> <img src="assets/badges/pypdf.svg" alt="pypdf" />
 
 **Deployment & Tooling**
 <br/>
@@ -122,9 +127,11 @@ majority-class baseline, cost-based metrics instead of accuracy, and contract an
 
 <img src="assets/badges/python.svg" /> <img src="assets/badges/pandas.svg" /> <img src="assets/badges/in-progress.svg" />
 
-Credit default prediction on the Home Credit dataset — feature engineering across several
-related tables (bureau history, previous applications, installments), gradient-boosted models,
-evaluated by ROC-AUC, with a scorecard-style view of what drives default.
+Credit default prediction on the Home Credit dataset (307k loan applications). **Done so far:** EDA
+showing why accuracy is the wrong metric here (8% default rate: an always-"no default" model scores
+0.92 accuracy but 0.5 AUC), plus findings that missing external scores and the pensioner sentinel in
+`DAYS_EMPLOYED` carry default signal. **Next:** logistic regression baseline, LightGBM with features
+from bureau and previous-application tables, and evaluation by ROC-AUC, Gini and KS.
 
 <!-- EDIT: add your best CV / leaderboard ROC-AUC once you have one -->
 
@@ -187,6 +194,7 @@ don't contain the answer. **hit@5 = 1.00** on a 10-question retrieval eval.
 | **Evaluation** | Classification reports, confusion matrices, ROC-AUC, regression error metrics |
 | **Deep learning** | Dense networks, CNNs for images, RNN/LSTM for sequences |
 | **Applied** | Time series, NLP text classification (TF-IDF + Naive Bayes), recommenders, LIME for interpretability |
+| **LLM & RAG** | Local RAG pipeline: chunking, embeddings, cosine retrieval, grounded answers with citations, hit@k evaluation (Ollama) |
 | **Statistics** | Distributions, correlation, hypothesis testing, A/B test analysis |
 | **Finance** | Cash flow forecasting, budgeting and variance analysis, credit covenants (DSCR), treasury and liquidity |
 | **Shipping** | joblib persistence served through Flask, Tkinter, or an aiogram Telegram bot |
