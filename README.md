@@ -1,9 +1,9 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D0D0D,45:8A2BE2,100:FF2E97&height=190&section=header&text=Ash-MLDev&fontSize=62&fontColor=00F0FF&animation=fadeIn&fontAlignY=34&desc=Finance%20analytics%20%E2%86%92%20Data%20Science%20and%20Machine%20Learning&descSize=17&descAlignY=54" width="100%" alt="banner" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2E3440,100:4C566A&height=190&section=header&text=Ash-MLDev&fontSize=62&fontColor=ECEFF4&animation=fadeIn&fontAlignY=34&desc=Finance%20analytics%20%E2%86%92%20Data%20Science%20and%20Machine%20Learning&descSize=17&descAlignY=54" width="100%" alt="banner" />
 
 <a href="https://github.com/Ash-MLDev">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=24&duration=3200&pause=900&color=00F0FF&center=true&vCenter=true&width=780&height=64&lines=Senior+Financial+Analyst+at+a+5G+telecom+operator;Credit+risk+%C2%B7+Churn+modeling;Open+to+Data+Science+%2F+ML+roles" alt="typing" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=24&duration=3200&pause=900&color=81A1C1&center=true&vCenter=true&width=780&height=64&lines=Senior+Financial+Analyst+at+a+5G+telecom+operator;Credit+risk+%C2%B7+Churn+modeling;Open+to+Data+Science+%2F+ML+roles" alt="typing" />
 </a>
 
 <br/>
@@ -11,7 +11,7 @@
 <a href="mailto:ashotpalyants@gmail.com"><img src="badges/email.svg" alt="Email" /></a>
 <a href="https://www.linkedin.com/in/ashotp"><img src="badges/linkedin.svg" alt="LinkedIn" /></a>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:00F0FF,50:8A2BE2,100:FF2E97&height=3&section=header" width="100%" alt="divider" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=4C566A&height=3&section=header" width="100%" alt="divider" />
 
 </div>
 
@@ -33,7 +33,7 @@ putting the finished model behind an interface someone can actually use.
 - Working languages: **English** and **Russian** (fluent)
 
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:FF2E97,50:8A2BE2,100:00F0FF&height=3&section=header" width="100%" alt="divider" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=4C566A&height=3&section=header" width="100%" alt="divider" />
 </div>
 
 ## Tech Stack
@@ -61,7 +61,7 @@ putting the finished model behind an interface someone can actually use.
 <img src="badges/flask.svg" alt="Flask" /> <img src="badges/aiogram.svg" alt="aiogram" /> <img src="badges/tkinter.svg" alt="Tkinter" /> <img src="badges/joblib.svg" alt="joblib" /> <img src="badges/jupyter.svg" alt="Jupyter" /> <img src="badges/git.svg" alt="Git" />
 
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:00F0FF,50:8A2BE2,100:FF2E97&height=3&section=header" width="100%" alt="divider" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=4C566A&height=3&section=header" width="100%" alt="divider" />
 </div>
 
 ## Projects
@@ -131,12 +131,21 @@ evaluated by ROC-AUC, with a scorecard-style view of what drives default.
 </td>
 <td width="50%" valign="top">
 
+### [CBU Docs Assistant — RAG over Central Bank Regulations](https://github.com/Ash-MLDev/RAG_CBuz)
+
+<img src="badges/python.svg" /> <img src="badges/numpy.svg" /> <img src="badges/ollama.svg" /> <img src="badges/in-progress.svg" />
+
+Question answering over five Central Bank of Uzbekistan regulations, built from scratch in plain
+Python with local models. PDF pages are chunked with page metadata, embedded with Qwen3, searched by
+cosine similarity, and answered with chunk-level citations. Says "I don't know" when the documents
+don't contain the answer. **hit@5 = 1.00** on a 10-question retrieval eval.
+
 </td>
 </tr>
 </table>
 
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:FF2E97,50:8A2BE2,100:00F0FF&height=3&section=header" width="100%" alt="divider" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=4C566A&height=3&section=header" width="100%" alt="divider" />
 </div>
 
 ## Experience
@@ -165,7 +174,7 @@ evaluated by ROC-AUC, with a scorecard-style view of what drives default.
 > BBA, Business Management with Finance — Westminster International University in Tashkent
 
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:00F0FF,50:8A2BE2,100:FF2E97&height=3&section=header" width="100%" alt="divider" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=4C566A&height=3&section=header" width="100%" alt="divider" />
 </div>
 
 ## What I Can Do
@@ -184,7 +193,7 @@ evaluated by ROC-AUC, with a scorecard-style view of what drives default.
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:FF2E97,50:8A2BE2,100:00F0FF&height=3&section=header" width="100%" alt="divider" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=4C566A&height=3&section=header" width="100%" alt="divider" />
 
 ## Contact
 
@@ -195,6 +204,6 @@ Open to Data Science, Credit Risk and ML roles — Tashkent, remote or relocatio
 
 <br/><br/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF2E97,55:8A2BE2,100:0D0D0D&height=140&section=footer" width="100%" alt="footer" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:4C566A,100:2E3440&height=140&section=footer" width="100%" alt="footer" />
 
 </div>
